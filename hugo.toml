@@ -1,0 +1,3 @@
+baseURL = 'https://zeno-ling.github.io/'
+locale = 'en-us'
+title = 'zeno-ling 的博客'
