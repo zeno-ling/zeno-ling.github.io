@@ -47,3 +47,28 @@ a_{21} & a_{22}
 $$
 
 希腊字母：\( \alpha, \beta, \theta, \lambda, \mu, \Omega \)，关系符 \( \le, \ge, \ne, \approx, \infty \)。
+
+## 绝对值、存在与任意
+
+绝对值直接写竖线 \( |x| \)，复杂一点用 `\left| ... \right|` 自动撑高：
+
+$$
+|x| = \begin{cases}
+x, & x \ge 0 \\
+-x, & x < 0
+\end{cases}
+$$
+
+范数用双竖线 `\left\| ... \right\|`：
+
+$$
+\| \boldsymbol{x} \| = \sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}
+$$
+
+存在用 `\exists`（∃），任意用 `\forall`（∀），属于用 `\in`，实数集用 `\mathbb{R}`。极限的 ε-δ 定义正好全用上：
+
+$$
+\forall \varepsilon > 0,\ \exists \delta > 0 : 0 < |x - a| < \delta \ \Rightarrow\ |f(x) - L| < \varepsilon
+$$
+
+还有不存在 `\nexists`：\( \nexists x \in \mathbb{R},\ x^2 < 0 \)。
