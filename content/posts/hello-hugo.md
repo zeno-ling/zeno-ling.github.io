@@ -1,6 +1,6 @@
 +++
 date = '2026-11-30T11:37:23+08:00'
-draft = false
+draft = true
 title = 'Hello Hugo'
 tags = ['Hugo', 'GitHub Pages']
 categories = ['技术']
